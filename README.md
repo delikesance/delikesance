@@ -2,7 +2,7 @@
 
 Développeur fullstack **TypeScript / Node.js · Vue.js / Nuxt**, orienté qualité et tests automatisés (**Playwright**).
 
-Depuis décembre 2024, je travaille sur une plateforme de réservation aérienne B2B : j'ai développé l'essentiel d'une API qui relie 36 compagnies via 11 fournisseurs NDC/GDS, et chaque fonctionnalité y est prouvée par de vraies requêtes sur les environnements de test des compagnies.
+Depuis décembre 2024, je travaille sur une plateforme de réservation aérienne B2B : j'ai développé l'essentiel d'une nouvelle API pour 36 compagnies (11 fournisseurs NDC/GDS), validée champ par champ par de vraies requêtes sur les environnements de test des compagnies.
 
 ### Ce qui compte pour moi
 
